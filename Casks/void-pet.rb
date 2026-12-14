@@ -4,8 +4,8 @@ cask "void-pet" do
   arch arm: "AppleSilicon", intel: "Intel"
 
   version "1.0"
-  sha256 arm:   "9478585d62211861805e727b49ec56a6f164eaa7a0a6ec93ee85bab7ab9a7d26",
-         intel: "fee8f566f813a94eab4922f372c7c1dd94f8c709fa2ee85c2d639fa6f670ed08"
+  sha256 arm:   "d624aa0f46a29244ea675a31bfb7bb274654fddef7d70f52b44e94247581f005",
+         intel: "3c6e309f9ed203fb4c682dd98fec5f94a372643febc33faf8b25b0a87b49851f"
 
   url "https://github.com/Icceeyyyy/void-pet/releases/download/v#{version}/Void-#{version}-macOS-#{arch}.dmg"
   name "Void"
